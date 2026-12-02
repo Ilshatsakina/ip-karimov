@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ИП Каримов И. А. - чертежи, 3D и дизайн на заказ</title>
+<meta name="description" content="Чертежи, 3D-модели, корпусная мебель, планировки, дизайн и видео на заказ. Удалённо по всей России. Оплата по ссылке картой или через СБП, электронный чек на почту.">
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --ink: #1b1f24;
+    --muted: #5b6573;
+    --line: #e3e6eb;
+    --accent: #1f5fbf;
+    --accent-soft: #e8f0fc;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+  header { background: var(--card); border-bottom: 1px solid var(--line); }
+  header .wrap { padding-top: 40px; padding-bottom: 36px; }
+  .who { font-size: 14px; color: var(--muted); letter-spacing: .02em; margin: 0 0 12px; }
+  h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.15; margin: 0 0 14px; text-wrap: balance; }
+  .lead { font-size: 18px; color: var(--muted); margin: 0 0 24px; max-width: 640px; }
+  .btn {
+    display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+    font-weight: 600; padding: 14px 22px; border-radius: 10px;
+  }
+  .btn:hover { filter: brightness(1.08); }
+  section { padding: 36px 0 8px; }
+  h2 { font-size: 24px; margin: 0 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+  .card h3 { font-size: 17px; margin: 0 0 6px; }
+  .card p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+  .price { font-weight: 700; color: var(--accent); }
+  .note { color: var(--muted); font-size: 15px; margin: 12px 0 0; }
+  ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 10px; }
+  ol.steps li {
+    counter-increment: s; background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 14px 16px 14px 56px; position: relative;
+  }
+  ol.steps li::before {
+    content: counter(s); position: absolute; left: 16px; top: 13px; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent-soft); color: var(--accent); font-weight: 700; display: grid; place-items: center; font-size: 15px;
+  }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+  .box p { margin: 0 0 10px; }
+  .box p:last-child { margin-bottom: 0; }
+  dl.req { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; }
+  dl.req dt { color: var(--muted); }
+  dl.req dd { margin: 0; overflow-wrap: anywhere; }
+  footer { padding: 32px 0 40px; color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+  @media (max-width: 480px) {
+    dl.req { grid-template-columns: 1fr; gap: 2px; }
+    dl.req dd { margin-bottom: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="who">Индивидуальный предприниматель Каримов Ильшат Ахатович</p>
+    <h1>Чертежи, 3D-модели и дизайн на&nbsp;заказ</h1>
+    <p class="lead">Делаем удалённо для частных клиентов и&nbsp;компаний по&nbsp;всей России. Оплата по&nbsp;ссылке картой или через СБП, электронный чек приходит на&nbsp;почту.</p>
+    <a class="btn" href="mailto:cto-ilshat@ya.ru">Написать и&nbsp;обсудить заказ</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="uslugi">
+    <h2>Услуги и цены</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Чертежи и рабочая документация</h3>
+        <p>Чертежи КМ, КМД, КЖ, узлы, конструкторская документация на&nbsp;изделия. Файлы DWG и&nbsp;PDF.</p>
+        <span class="price">от 2&nbsp;000 ₽</span>
+      </div>
+      <div class="card">
+        <h3>Корпусная мебель</h3>
+        <p>3D-модели кухонь и&nbsp;шкафов, деталировка, карты раскроя и&nbsp;файлы для производства.</p>
+        <span class="price">от 1&nbsp;500 ₽</span>
+      </div>
+      <div class="card">
+        <h3>Планировки и визуализации</h3>
+        <p>Планировка квартиры с&nbsp;мебелью и&nbsp;сантехникой, 3D-визуализация интерьера.</p>
+        <span class="price">от 700 ₽</span>
+      </div>
+      <div class="card">
+        <h3>Проекты и расчёты</h3>
+        <p>Проект электроснабжения квартиры, расчёт опор и&nbsp;навесов, проекты производства работ.</p>
+        <span class="price">от 5&nbsp;000 ₽</span>
+      </div>
+      <div class="card">
+        <h3>Графический дизайн</h3>
+        <p>Логотипы, перевод в&nbsp;вектор, макеты для печати, упаковка, баннеры.</p>
+        <span class="price">от 350 ₽</span>
+      </div>
+      <div class="card">
+        <h3>Видео и анимация</h3>
+        <p>Монтаж роликов, анимация, очистка звука.</p>
+        <span class="price">от 1&nbsp;000 ₽</span>
+      </div>
+      <div class="card">
+        <h3>Реклама и сайты</h3>
+        <p>Настройка Яндекс Директа и&nbsp;объявлений на&nbsp;Авито, правки сайтов на&nbsp;Tilda.</p>
+        <span class="price">от 1&nbsp;200 ₽</span>
+      </div>
+    </div>
+    <p class="note">Точную цену и&nbsp;срок называем после того, как прочитаем задачу, до&nbsp;оплаты.</p>
+  </section>
+
+  <section id="kak">
+    <h2>Как мы работаем</h2>
+    <ol class="steps">
+      <li>Вы присылаете задачу: описание, размеры, примеры.</li>
+      <li>Называем цену и&nbsp;срок, договариваемся о&nbsp;результате.</li>
+      <li>Вы вносите предоплату 50&nbsp;% по&nbsp;ссылке на&nbsp;оплату. Небольшие заказы оплачиваются сразу целиком.</li>
+      <li>Делаем работу, показываем результат и&nbsp;вносим правки в&nbsp;рамках задачи.</li>
+      <li>После приёмки вы оплачиваете остаток и&nbsp;получаете итоговые файлы.</li>
+    </ol>
+  </section>
+
+  <section id="oplata">
+    <h2>Оплата</h2>
+    <div class="box">
+      <p>Оплата по&nbsp;ссылке банковской картой или через Систему быстрых платежей. Платёж проводит АО&nbsp;«ТБанк».</p>
+      <p>После оплаты на&nbsp;указанную почту приходит электронный кассовый чек.</p>
+      <p>Компаниям и&nbsp;ИП выставляем счёт, оплата на&nbsp;расчётный счёт.</p>
+    </div>
+  </section>
+
+  <section id="vozvrat">
+    <h2>Отказ от заказа и возврат</h2>
+    <div class="box">
+      <p>Если работа ещё не&nbsp;начата, возвращаем предоплату полностью.</p>
+      <p>Если работа начата, возвращаем предоплату за&nbsp;вычетом стоимости уже выполненной части.</p>
+      <p>Чтобы вернуть деньги, напишите на&nbsp;почту, указанную ниже. Возврат приходит тем же способом, которым вы платили, в&nbsp;течение 10&nbsp;рабочих дней.</p>
+    </div>
+  </section>
+
+  <section id="dannye">
+    <h2>Персональные данные</h2>
+    <div class="box">
+      <p>Имя, почту и&nbsp;телефон, которые вы сообщаете, используем только для выполнения заказа и&nbsp;отправки чека. Третьим лицам их&nbsp;не&nbsp;передаём, кроме банка и&nbsp;оператора фискальных данных, без которых невозможны оплата и&nbsp;чек.</p>
+    </div>
+  </section>
+
+  <section id="kontakty">
+    <h2>Контакты и реквизиты</h2>
+    <div class="box">
+      <dl class="req">
+        <dt>Исполнитель</dt><dd>Индивидуальный предприниматель Каримов Ильшат Ахатович</dd>
+        <dt>ИНН</dt><dd>165112183578</dd>
+        <dt>ОГРНИП</dt><dd>326169000287791</dd>
+        <dt>Почта</dt><dd><a href="mailto:cto-ilshat@ya.ru">cto-ilshat@ya.ru</a></dd>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 ИП Каримов И. А.</div>
+</footer>
+
+</body>
+</html>
